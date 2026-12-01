@@ -21,3 +21,4 @@ uv run python scripts/profile_entry.py
 
 Workflow file: `.github/workflows/ci.yml`. Make each job a required status
 check in GitHub: Settings > Branches > Branch protection rules.
+CI demo
